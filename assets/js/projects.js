@@ -2,7 +2,7 @@
   'use strict';
   var box=document.getElementById('project-list');
   if(!box)return;
-  fetch('assets/data/projects.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(items){
+  fetch('/assets/data/projects.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(items){
     box.innerHTML='';
     items.forEach(function(p){
       var a=document.createElement('article');a.className='card reveal';
