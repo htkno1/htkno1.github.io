@@ -68,6 +68,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-
 .status.show{display:block}
 .status.ok{background:rgba(56,217,169,.12);border:1px solid var(--accent);color:var(--text)}
 .status.err{background:rgba(255,122,122,.10);border:1px solid #ff7a7a;color:var(--text)}
+.turnstile-holder{margin:16px 0 4px;min-height:68px}
 .spinner{width:16px;height:16px;border:2px solid rgba(255,255,255,.35);border-top-color:currentColor;border-radius:50%;display:inline-block;animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
