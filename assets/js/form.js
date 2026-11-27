@@ -6,6 +6,20 @@
   var btn=document.getElementById('submit-btn');
   var started=Date.now();
   var sending=false;
+  var turnstileKey=window.TURNSTILE_SITE_KEY||'';
+
+  // Cloudflare Turnstile is added only when a public site key is configured.
+  // The matching secret is verified server-side by the Worker, never in this page.
+  if(turnstileKey){
+    var holder=document.createElement('div');
+    holder.className='turnstile-holder';
+    holder.innerHTML='<div class="cf-turnstile" data-sitekey="'+turnstileKey.replace(/[^A-Za-z0-9_-]/g,'')+'" data-theme="'+document.documentElement.dataset.theme+'"></div>';
+    form.insertBefore(holder,btn.parentNode);
+    var script=document.createElement('script');
+    script.src='https://challenges.cloudflare.com/turnstile/v0/api.js';
+    script.async=true;script.defer=true;
+    document.head.appendChild(script);
+  }
 
   function show(msg,ok){
     status.textContent=msg;
@@ -45,6 +59,8 @@
     });
     d.consent=true;
     d._t=Date.now()-started;
+    var challenge=document.querySelector('[name="cf-turnstile-response"]');
+    if(challenge)d.cfTurnstileResponse=challenge.value;
     return d;
   }
 
@@ -68,6 +84,10 @@
 
     var endpoint=(window.PROJECT_REQUEST_ENDPOINT||'').replace(/\/$/,'');
     if(!endpoint){show('The request service is not configured yet. Please try again shortly.',false);return;}
+    if(turnstileKey){
+      var verify=document.querySelector('[name="cf-turnstile-response"]');
+      if(!verify||!verify.value){show('Please complete the verification challenge before sending.',false);return;}
+    }
 
     sending=true;btn.disabled=true;btn.innerHTML='<span class="spinner"></span> Sending…';
     show('Sending your request…',true);
