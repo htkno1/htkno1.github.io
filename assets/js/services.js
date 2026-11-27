@@ -2,7 +2,7 @@
   'use strict';
   var box=document.getElementById('service-list');
   if(!box)return;
-  fetch('assets/data/services.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(items){
+  fetch('/assets/data/services.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(items){
     box.innerHTML='';
     items.forEach(function(s){
       var a=document.createElement('article');a.className='card reveal';
