@@ -1,0 +1,20 @@
+[
+  {"icon":"🌐","name":"Fullstack Website Development","description":"End-to-end websites with frontend, backend and data working together."},
+  {"icon":"🏢","name":"Business Websites","description":"Clear, credible sites that present a business and its services."},
+  {"icon":"🚀","name":"Landing Pages","description":"Focused single-page sites for a product, campaign or idea."},
+  {"icon":"🛒","name":"E-commerce Applications","description":"Product listings, carts and checkout flows scoped to a realistic budget."},
+  {"icon":"📱","name":"Web Applications","description":"Interactive, mobile-friendly applications that run in the browser."},
+  {"icon":"🔧","name":"Backend Development","description":"Server logic, authentication and business rules."},
+  {"icon":"🔌","name":"REST API Development","description":"Well-documented APIs for applications and integrations."},
+  {"icon":"🗄️","name":"Database Design","description":"Schemas, relationships and query-friendly data structures."},
+  {"icon":"🎨","name":"Frontend UI Development","description":"Responsive interfaces with accessible, clean interaction."},
+  {"icon":"🧱","name":"Custom Software","description":"Software shaped around a specific workflow or requirement."},
+  {"icon":"🐞","name":"Bug Fixing","description":"Diagnose and repair defects in existing software."},
+  {"icon":"⚡","name":"Code Optimization","description":"Improve performance and reduce unnecessary complexity."},
+  {"icon":"♻️","name":"Refactoring","description":"Make code easier to understand, test and maintain."},
+  {"icon":"🤖","name":"Automation","description":"Automate repetitive tasks and data processing."},
+  {"icon":"🧠","name":"AI Integration","description":"Practical AI and API features where they add real value."},
+  {"icon":"📦","name":"DevOps and Deployment","description":"CI/CD, GitHub Actions and static or cloud deployment."},
+  {"icon":"🌍","name":"Open-source Contributions","description":"Contributions and maintenance in public repositories."},
+  {"icon":"🩺","name":"Maintenance and Technical Support","description":"Ongoing fixes, updates and small improvements."}
+]

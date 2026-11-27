@@ -1,0 +1,14 @@
+{
+  "name": "htkno1 — Fullstack Developer Portfolio",
+  "short_name": "htkno1",
+  "description": "Your Ideas, My Code. Affordable fullstack development for everyone.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    {"src": "assets/avatar-optimized.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+    {"src": "assets/avatar-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any"}
+  ]
+}

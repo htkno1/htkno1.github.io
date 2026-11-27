@@ -1,0 +1,17 @@
+[
+  {
+    "name": "DTH – Philippines Personal Survival Dashboard",
+    "description": "Mobile-first static dashboard for an FPTU AI student internship in Metro Manila: interactive map, emergency contacts, safety guides, transport information, English phrases, shopping checklist, budget tools and offline PWA support. All data entries carry sources and verification dates.",
+    "technologies": ["JavaScript", "HTML", "CSS", "Leaflet", "OpenStreetMap", "JSON", "PWA", "GitHub Actions"],
+    "links": [
+      {"label": "Repository", "url": "https://github.com/htkno1/dth-philippines-safety"},
+      {"label": "Live demo", "url": "https://htkno1.github.io/dth-philippines-safety/"}
+    ]
+  },
+  {
+    "name": "ARTEX — open-source maintenance",
+    "description": "Community continuation of the AGPL-3.0 autonomous penetration testing project. Maintained as an open-source repository; original authorship of the codebase is not claimed.",
+    "technologies": ["Go", "Docker", "GitHub Actions CI", "AGPL-3.0"],
+    "links": [{"label": "Repository", "url": "https://github.com/htkno1/ARTEX"}]
+  }
+]

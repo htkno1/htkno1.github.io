@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Request a Project — htkno1 Freelance Developer</title>
+<meta name="description" content="Tell me about your idea, requirements and budget. Small tasks and complete software products are welcome. Public project request form — no GitHub account required.">
+<link rel="canonical" href="https://htkno1.github.io/hire/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="manifest" href="/manifest.json">
+<link rel="stylesheet" href="/assets/css/styles.css"><script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav">
+<a class="brand" href="/"><img src="/assets/avatar-optimized.png" alt=""><span>htkno1<small>FULLSTACK DEVELOPER</small></span></a>
+<nav class="nav-links" aria-label="Main navigation"><a href="/">Home</a><a href="/about/">About</a><a href="/projects/">Projects</a><a href="/services/">Services</a><a href="/hire/" aria-current="page">Request a Project</a></nav>
+<div class="nav-actions"><button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme">◐</button><a class="btn btn-ghost" href="/services/">Services</a></div>
+</div></header>
+<main>
+<section><div class="container form-wrap">
+<div class="section-head reveal"><span class="eyebrow">The only public contact channel</span><h1 style="font-size:clamp(2rem,4vw,3rem)">Let's Build Your Next Project.</h1>
+<p class="lead">Tell me about your idea, requirements, and budget. Whether it is a small task or a complete software product, I am happy to review your project.</p>
+<p class="note">You do not need a GitHub account. Partial specifications are fine — you do not need to know technical terminology. No personal contact details are published anywhere on this site.</p></div>
+
+<form id="project-form" novalidate>
+<div class="honeypot" aria-hidden="true"><label>Website<input type="text" name="website" id="website" tabindex="-1" autocomplete="off"></label></div>
+
+<fieldset><legend>1 · Customer information</legend><div class="field-grid">
+<div class="field"><label for="full_name">Full name <span class="required">*</span></label><input id="full_name" name="full_name" required maxlength="120" autocomplete="name"><span class="error-msg">Please enter your name.</span></div>
+<div class="field"><label for="email">Email address <span class="required">*</span></label><input id="email" name="email" type="email" required maxlength="160" autocomplete="email"><span class="error-msg">Please enter a valid email address.</span></div>
+<div class="field"><label for="country">Country</label><input id="country" name="country" maxlength="80" autocomplete="country-name"></div>
+<div class="field"><label for="company">Company name <em>(optional)</em></label><input id="company" name="company" maxlength="140" autocomplete="organization"></div>
+<div class="field"><label for="preferred_language">Preferred language</label><select id="preferred_language" name="preferred_language"><option value="">Not specified</option><option>English</option><option>Tiếng Việt</option><option>Other</option></select></div>
+<div class="field"><label for="contact_method">Preferred contact method</label><select id="contact_method" name="contact_method"><option value="">Not specified</option><option>Email</option><option>Zalo</option><option>Other</option></select><p class="hint">This is only used to review your request privately.</p></div>
+</div></fieldset>
+
+<fieldset><legend>2 · Project details</legend><div class="field-grid">
+<div class="field"><label for="project_title">Project title <span class="required">*</span></label><input id="project_title" name="project_title" required maxlength="160"><span class="error-msg">Please give your project a short title.</span></div>
+<div class="field"><label for="category">Project category <span class="required">*</span></label><select id="category" name="category" required><option value="">Choose…</option><option>Fullstack Website Development</option><option>Business Website</option><option>Landing Page</option><option>E-commerce Application</option><option>Web Application</option><option>Backend / REST API</option><option>Database Design</option><option>Frontend UI Development</option><option>Custom Software</option><option>Bug Fixing / Optimization</option><option>Refactoring</option><option>Automation</option><option>AI Integration</option><option>DevOps / Deployment</option><option>Open-source Contribution</option><option>Maintenance / Support</option><option>Other / Not sure yet</option></select><span class="error-msg">Please choose a category (or “Other / Not sure yet”).</span></div>
+<div class="field" style="grid-column:1/-1"><label for="description">Project description <span class="required">*</span></label><textarea id="description" name="description" required maxlength="5000" placeholder="What should the software do? Who will use it? What problem does it solve?"></textarea><span class="error-msg">Please describe your project briefly.</span></div>
+<div class="field"><label for="required_language">Required programming language <em>(optional)</em></label><input id="required_language" name="required_language" maxlength="160"></div>
+<div class="field"><label for="required_framework">Required framework <em>(optional)</em></label><input id="required_framework" name="required_framework" maxlength="160"></div>
+<div class="field"><label for="frontend_requirements">Frontend requirements</label><input id="frontend_requirements" name="frontend_requirements" maxlength="300"></div>
+<div class="field"><label for="backend_requirements">Backend requirements</label><input id="backend_requirements" name="backend_requirements" maxlength="300"></div>
+<div class="field"><label for="database_requirements">Database requirements</label><input id="database_requirements" name="database_requirements" maxlength="300"></div>
+<div class="field"><label for="api_integrations">API integrations</label><input id="api_integrations" name="api_integrations" maxlength="300"></div>
+<div class="field"><label for="deployment_requirements">Deployment requirements</label><input id="deployment_requirements" name="deployment_requirements" maxlength="300"></div>
+<div class="field"><label for="reference_website">Reference website</label><input id="reference_website" name="reference_website" type="url" maxlength="300" placeholder="https://…"></div>
+<div class="field"><label for="github_repository">GitHub repository</label><input id="github_repository" name="github_repository" type="url" maxlength="300" placeholder="https://github.com/…"></div>
+<div class="field"><label for="figma_url">Figma URL</label><input id="figma_url" name="figma_url" type="url" maxlength="300" placeholder="https://figma.com/…"></div>
+</div></fieldset>
+
+<fieldset><legend>3 · Budget &amp; timeline</legend><div class="field-grid">
+<div class="field"><label for="budget_amount">Estimated budget <em>(optional)</em></label><input id="budget_amount" name="budget_amount" inputmode="decimal" maxlength="30" placeholder="e.g. 300"></div>
+<div class="field"><label for="currency">Currency</label><select id="currency" name="currency"><option value="USD">USD</option><option value="VND">VND</option><option value="Other">Other</option></select></div>
+<div class="field"><label for="deadline">Expected deadline</label><input id="deadline" name="deadline" maxlength="80" placeholder="e.g. end of November, flexible"></div>
+<div class="field"><label for="priority">Project priority</label><select id="priority" name="priority"><option value="">Not specified</option><option>Low — whenever convenient</option><option>Normal</option><option>High — time sensitive</option></select></div>
+</div></fieldset>
+
+<fieldset><legend>4 · Additional information</legend><div class="field-grid">
+<div class="field"><label for="additional_requirements">Additional requirements</label><textarea id="additional_requirements" name="additional_requirements" maxlength="4000"></textarea></div>
+<div class="field"><label for="project_references">Optional project references</label><textarea id="project_references" name="project_references" maxlength="2000" placeholder="Links, files or examples you already have"></textarea></div>
+</div></fieldset>
+
+<fieldset><legend>5 · Privacy &amp; consent</legend>
+<label class="consent"><input type="checkbox" id="consent" name="consent" required><span>I consent to the processing of the information I entered for the purpose of reviewing and responding to my project request. I understand the request is stored privately and is not published. <span class="required">*</span></span></label>
+<span class="error-msg" id="consent-error">Consent is required to submit a request.</span>
+<p class="hint">Only the information needed to review a project is collected. No marketing emails. No public display of your details.</p>
+</fieldset>
+
+<div class="cta-row"><button class="btn btn-primary" type="submit" id="submit-btn">Send project request</button><button class="btn btn-ghost" type="reset">Clear form</button></div>
+<div class="status" id="form-status" role="status" aria-live="polite"></div>
+</form>
+</div></section>
+</main>
+<footer class="footer"><div class="container"><strong>htkno1</strong> — Fullstack Developer | Open-Source Developer | Software Engineer. Public requests: <a href="/hire/">/hire/</a>. No personal contact details are published here.</div></footer>
+<script src="/assets/js/config.js" defer></script>
+<script src="/assets/js/form.js" defer></script>
+</body></html>
